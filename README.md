@@ -29,14 +29,16 @@ A classic Snake Game built using **HTML, CSS, and Vanilla JavaScript**.
 4. Avoid hitting the walls or your own body.
 5. Try to beat your highest score!
 
+**Note:** This game is currently designed for laptops and desktops and requires a keyboard to play.
+
 ## 🌐 Live Demo
 
-[Play Snake Game](YOUR_NETLIFY_URL)
+Try Now :- https://classic-snake-game-s.netlify.app/
 
 ## 💻 Run Locally
 
 1. Clone this repository:
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone 
 
 2. Open the project folder.
 3. Run `index.html` in your browser.
