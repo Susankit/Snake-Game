@@ -38,7 +38,7 @@ Try Now :- https://classic-snake-game-s.netlify.app/
 ## 💻 Run Locally
 
 1. Clone this repository:
-   git clone 
+   git clone https://github.com/Susankit/Snake-Game
 
 2. Open the project folder.
 3. Run `index.html` in your browser.
